@@ -1,11 +1,13 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3498db,100:8e44ad&height=250&section=header&text=Hi%2C%20I%27m%20Li%20Ji%20%F0%9F%91%8B&fontSize=50&fontAlignY=35&desc=Nankai%20%E2%86%92%20Tsinghua%20%E2%86%92%20Nowhere.%20Nothing%20but%20happiness.&descSize=18&descAlignY=55&animation=twinkling" alt="header" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://royce-lee-site.pages.dev/"><img src="https://img.shields.io/badge/Blog-royce--lee--site.pages.dev-3b82f6?style=flat&logo=firefox-browser&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Royce17&color=blue&style=flat" alt="profile views" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=4000&pause=1200&color=A6E22E&center=true&vCenter=true&width=520&lines=Hi+there%2C+I%27m+Li+Ji+%F0%9F%91%8B;AI+Agent+%C2%B7+Vibe+Coding;Nankai+%C2%B7+Tsinghua+%C2%B7+Nowhere" alt="Typing intro" />
+
+<br />
+
+<a href="https://royce-lee-site.pages.dev/"><img src="https://img.shields.io/badge/Blog-royce--lee--site.pages.dev-3b82f6?style=flat&logo=firefox-browser&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=Royce17&color=blue&style=flat" alt="profile views" />
+
+</div>
 
 ## 🧑‍💻 About Me
 
