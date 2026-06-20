@@ -15,17 +15,6 @@
 - ✍️ Writing at [royce-lee-site.pages.dev](https://royce-lee-site.pages.dev/)
 - 💬 Nothing but happiness.
 
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [career-ops](https://github.com/Royce17/career-ops) | AI-powered job search system built on Claude Code | TypeScript |
-| [my-brain-template](https://github.com/Royce17/my-brain-template) | Personal knowledge base + website template | TypeScript / Next.js |
-| [GPT-for-E-Commerce](https://github.com/Royce17/GPT-for-E-Commerce) | IMDT Agent team live-streaming GPT experiment | CSS / LLM |
-| [Word2World](https://github.com/Royce17/Word2World) | LLM-based playable world generation | Python / LLM |
-| [game-vibe-coding-guide](https://github.com/Royce17/game-vibe-coding-guide) | A solution towards game vibe coding | Markdown |
-| [LifeTrace](https://github.com/Royce17/LifeTrace) | Auto-manage your personal task context with AI | TypeScript |
-
 ## 🛠️ Tech Stack
 
 <p>
@@ -50,15 +39,10 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Royce17&theme=tokyo-night&hide_border=true" alt="activity graph" />
 </p>
 
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Royce17&theme=onedark&no-frame=true&column=7" alt="trophies" />
-</p>
-
 ## 📫 Connect With Me
 
 - Blog: https://royce-lee-site.pages.dev/
+- Email: [1711342@mail.nankai.edu.cn](mailto:1711342@mail.nankai.edu.cn)
 - GitHub: https://github.com/Royce17
 
 <p align="center">
